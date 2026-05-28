@@ -259,11 +259,7 @@ mapty/
 
 ---
 
-## 📝 License
 
-This project is open source and available under the MIT License.
-
----
 
 ## 🤝 Contributing
 
@@ -277,4 +273,4 @@ If you find this project helpful, please consider giving it a star! ⭐
 
 ---
 
-**Built with ❤️ using Vanilla JavaScript**
+**Built with ❤️ **
